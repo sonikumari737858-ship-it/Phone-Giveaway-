@@ -1,0 +1,1584 @@
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Win a Brand New Smartphone! | Giveaway</title>
+    <meta name="description" content="Enter our exclusive smartphone giveaway! Limited slots available. Join thousands of participants now!">
+    <style>
+        :root {
+            --bg-deep: #06060f;
+            --bg-card: rgba(255, 255, 255, 0.03);
+            --glass: rgba(255, 255, 255, 0.05);
+            --glass-border: rgba(255, 255, 255, 0.1);
+            --gold: #f0a832;
+            --gold-light: #fcc849;
+            --accent: #e8548c;
+            --accent2: #7c3aed;
+            --success: #22c55e;
+            --danger: #ef4444;
+            --text: #e8e8f0;
+            --text-muted: #9999b0;
+            --text-dim: #6b6b80;
+            --radius-lg: 24px;
+            --radius-md: 16px;
+            --radius-sm: 10px;
+            --shadow-glow: 0 0 60px rgba(240, 168, 50, 0.25);
+            --shadow-card: 0 8px 40px rgba(0, 0, 0, 0.4);
+            --font: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            font-family: var(--font);
+            background: var(--bg-deep);
+            color: var(--text);
+            min-height: 100vh;
+            overflow-x: hidden;
+            line-height: 1.5;
+            -webkit-font-smoothing: antialiased;
+            background-image:
+                radial-gradient(ellipse at 20% 10%, rgba(124, 58, 237, 0.12) 0%, transparent 60%),
+                radial-gradient(ellipse at 80% 30%, rgba(232, 84, 140, 0.1) 0%, transparent 55%),
+                radial-gradient(ellipse at 50% 70%, rgba(240, 168, 50, 0.08) 0%, transparent 50%),
+                radial-gradient(ellipse at 10% 85%, rgba(124, 58, 237, 0.06) 0%, transparent 45%);
+            background-attachment: fixed;
+        }
+
+        /* ─── Floating particles ─── */
+        .particles-container {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 0;
+            overflow: hidden;
+        }
+        .particle {
+            position: absolute;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.4);
+            animation: floatUp linear infinite;
+            opacity: 0;
+        }
+        @keyframes floatUp {
+            0% {
+                transform: translateY(105vh) scale(0);
+                opacity: 0;
+            }
+            3% {
+                opacity: 0.7;
+            }
+            70% {
+                opacity: 0.15;
+            }
+            100% {
+                transform: translateY(-10vh) scale(1.4);
+                opacity: 0;
+            }
+        }
+
+        /* ─── Main container ─── */
+        .main-container {
+            position: relative;
+            z-index: 1;
+            max-width: 500px;
+            margin: 0 auto;
+            padding: 16px 16px 40px;
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        /* ─── Glass card ─── */
+        .glass-card {
+            background: var(--glass);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--radius-lg);
+            padding: 20px 18px;
+            box-shadow: var(--shadow-card);
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+        .glass-card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(ellipse at 30% 20%, rgba(255, 255, 255, 0.02) 0%, transparent 60%);
+            pointer-events: none;
+        }
+
+        /* ─── Hero section ─── */
+        .hero-section {
+            text-align: center;
+            padding: 28px 18px 22px;
+            position: relative;
+        }
+        .hero-badge {
+            display: inline-block;
+            background: rgba(240, 168, 50, 0.15);
+            color: var(--gold-light);
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            padding: 6px 14px;
+            border-radius: 50px;
+            margin-bottom: 16px;
+            border: 1px solid rgba(240, 168, 50, 0.25);
+            animation: pulseBadge 2.5s ease-in-out infinite;
+        }
+        @keyframes pulseBadge {
+            0%,
+            100% {
+                box-shadow: 0 0 0 0 rgba(240, 168, 50, 0.3);
+            }
+            50% {
+                box-shadow: 0 0 0 14px rgba(240, 168, 50, 0);
+            }
+        }
+
+        /* ─── Phone mockup ─── */
+        .phone-mockup-wrapper {
+            position: relative;
+            display: inline-block;
+            margin: 8px 0 18px;
+        }
+        .phone-glow {
+            position: absolute;
+            inset: -30px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(240, 168, 50, 0.3) 0%, rgba(232, 84, 140, 0.15) 40%, transparent 70%);
+            filter: blur(30px);
+            animation: glowPulse 3s ease-in-out infinite;
+            pointer-events: none;
+        }
+        @keyframes glowPulse {
+            0%,
+            100% {
+                transform: scale(1);
+                opacity: 0.7;
+            }
+            50% {
+                transform: scale(1.15);
+                opacity: 1;
+            }
+        }
+        .phone-mockup {
+            position: relative;
+            width: 130px;
+            height: 260px;
+            background: linear-gradient(145deg, #2a2a3a, #1a1a28);
+            border-radius: 22px;
+            padding: 7px;
+            box-shadow:
+                0 0 0 2px #3a3a4a,
+                0 0 0 3px #1a1a24,
+                0 0 0 5px #2a2a38,
+                0 20px 50px rgba(0, 0, 0, 0.5),
+                inset 0 1px 0 rgba(255, 255, 255, 0.05);
+            z-index: 1;
+        }
+        .phone-screen {
+            width: 100%;
+            height: 100%;
+            border-radius: 16px;
+            background: linear-gradient(160deg, #1a0533 0%, #0d1b3e 25%, #0a0a20 50%, #1a0a2e 75%, #0a1530 100%);
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .phone-screen-inner {
+            text-align: center;
+        }
+        .phone-screen-icon {
+            font-size: 3rem;
+            filter: drop-shadow(0 0 20px rgba(240, 168, 50, 0.6));
+            animation: floatPhone 4s ease-in-out infinite;
+        }
+        @keyframes floatPhone {
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-8px);
+            }
+        }
+        .phone-notch {
+            position: absolute;
+            top: 8px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 50px;
+            height: 5px;
+            background: #0a0a14;
+            border-radius: 20px;
+            z-index: 2;
+        }
+        .phone-screen-shine {
+            position: absolute;
+            top: 12%;
+            left: 8%;
+            width: 35%;
+            height: 55%;
+            background: linear-gradient(180deg, rgba(255, 255, 255, 0.06) 0%, rgba(255, 255, 255, 0.01) 100%);
+            border-radius: 50%;
+            transform: rotate(-20deg);
+            pointer-events: none;
+        }
+
+        /* ─── Typography ─── */
+        .hero-title {
+            font-size: 1.6rem;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            margin-bottom: 4px;
+            background: linear-gradient(135deg, #ffffff 0%, #e0d8f0 40%, #fcc849 70%, #f0a832 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            line-height: 1.2;
+        }
+        .hero-subtitle {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            font-weight: 500;
+            margin-bottom: 2px;
+        }
+
+        /* ─── Countdown ─── */
+        .countdown-card {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 14px 16px;
+            background: rgba(239, 68, 68, 0.08);
+            border: 1px solid rgba(239, 68, 68, 0.2);
+            border-radius: var(--radius-md);
+            flex-wrap: wrap;
+        }
+        .countdown-label {
+            font-size: 0.78rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: #f87171;
+        }
+        .countdown-digits {
+            font-size: 1.7rem;
+            font-weight: 900;
+            letter-spacing: 0.04em;
+            color: #fff;
+            font-variant-numeric: tabular-nums;
+            font-family: 'SF Mono', 'Cascadia Code', 'Consolas', monospace;
+            background: rgba(0, 0, 0, 0.35);
+            padding: 4px 12px;
+            border-radius: 8px;
+            min-width: 100px;
+            text-align: center;
+        }
+        .countdown-urgent {
+            animation: urgentPulse 0.8s ease-in-out infinite;
+            color: #fca5a5;
+        }
+        @keyframes urgentPulse {
+            0%,
+            100% {
+                opacity: 1;
+            }
+            50% {
+                opacity: 0.5;
+            }
+        }
+
+        /* ─── Slots ─── */
+        .slots-row {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: #fbbf24;
+            padding: 6px 0;
+        }
+        .slots-number {
+            font-weight: 900;
+            font-size: 1.3rem;
+            color: #f87171;
+            animation: slotDecrease 0.4s ease-out;
+        }
+        @keyframes slotDecrease {
+            0% {
+                transform: scale(1.5);
+                color: #fff;
+            }
+            100% {
+                transform: scale(1);
+                color: #f87171;
+            }
+        }
+        .slots-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #f87171;
+            animation: dotBlink 1s ease-in-out infinite;
+        }
+        @keyframes dotBlink {
+            0%,
+            100% {
+                opacity: 1;
+                box-shadow: 0 0 6px #f87171;
+            }
+            50% {
+                opacity: 0.3;
+                box-shadow: 0 0 2px #f87171;
+            }
+        }
+
+        /* ─── Buttons ─── */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            font-family: var(--font);
+            font-weight: 700;
+            font-size: 0.95rem;
+            border: none;
+            cursor: pointer;
+            border-radius: 50px;
+            padding: 14px 28px;
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+            letter-spacing: 0.02em;
+            -webkit-user-select: none;
+            user-select: none;
+            white-space: nowrap;
+            text-decoration: none;
+        }
+        .btn:active {
+            transform: scale(0.96);
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #f0a832 0%, #e8871e 50%, #d4721a 100%);
+            color: #1a0a00;
+            font-size: 1.05rem;
+            padding: 16px 36px;
+            box-shadow: 0 8px 30px rgba(240, 168, 50, 0.35);
+            letter-spacing: 0.03em;
+            animation: btnShine 3s ease-in-out infinite;
+            width: 100%;
+            max-width: 320px;
+        }
+        .btn-primary:hover {
+            box-shadow: 0 12px 40px rgba(240, 168, 50, 0.5);
+            transform: translateY(-2px);
+        }
+        @keyframes btnShine {
+            0%,
+            100% {
+                box-shadow: 0 8px 30px rgba(240, 168, 50, 0.35);
+            }
+            50% {
+                box-shadow: 0 8px 50px rgba(240, 168, 50, 0.6), 0 0 80px rgba(240, 168, 50, 0.2);
+            }
+        }
+
+        .btn-share {
+            background: var(--glass);
+            border: 1px solid var(--glass-border);
+            color: #fff;
+            font-size: 0.82rem;
+            padding: 10px 16px;
+            border-radius: var(--radius-sm);
+            gap: 6px;
+            flex: 1;
+            min-width: 80px;
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+        .btn-share:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: rgba(255, 255, 255, 0.25);
+        }
+        .btn-share:active {
+            background: rgba(255, 255, 255, 0.15);
+        }
+        .btn-share.whatsapp {
+            background: rgba(37, 211, 102, 0.15);
+            border-color: rgba(37, 211, 102, 0.3);
+            color: #25d366;
+        }
+        .btn-share.telegram {
+            background: rgba(0, 136, 204, 0.15);
+            border-color: rgba(0, 136, 204, 0.3);
+            color: #08c;
+        }
+        .btn-share.copy {
+            background: rgba(255, 255, 255, 0.06);
+            border-color: rgba(255, 255, 255, 0.2);
+            color: #ccc;
+        }
+        .btn-share svg {
+            width: 18px;
+            height: 18px;
+            flex-shrink: 0;
+        }
+
+        /* ─── Progress bar ─── */
+        .progress-section {
+            margin: 6px 0;
+        }
+        .progress-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 6px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+        .progress-count {
+            color: var(--gold-light);
+            font-weight: 900;
+            font-size: 1rem;
+        }
+        .progress-bar-outer {
+            height: 10px;
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        .progress-bar-inner {
+            height: 100%;
+            background: linear-gradient(90deg, #f0a832, #fcc849);
+            border-radius: 10px;
+            transition: width 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: 0 0 12px rgba(240, 168, 50, 0.5);
+        }
+
+        /* ─── Spinner ─── */
+        .spinner {
+            display: inline-block;
+            width: 22px;
+            height: 22px;
+            border: 2.5px solid rgba(255, 255, 255, 0.25);
+            border-top-color: #fff;
+            border-radius: 50%;
+            animation: spin 0.7s linear infinite;
+            vertical-align: middle;
+        }
+        @keyframes spin {
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        /* ─── Success state ─── */
+        .success-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(34, 197, 94, 0.12);
+            color: #4ade80;
+            font-weight: 700;
+            font-size: 0.9rem;
+            padding: 8px 16px;
+            border-radius: 50px;
+            border: 1px solid rgba(34, 197, 94, 0.3);
+        }
+        .confirmation-id {
+            font-family: 'SF Mono', 'Cascadia Code', 'Consolas', monospace;
+            background: rgba(0, 0, 0, 0.4);
+            padding: 8px 14px;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            letter-spacing: 0.05em;
+            color: #fcc849;
+            word-break: break-all;
+            text-align: center;
+            border: 1px dashed rgba(240, 168, 50, 0.3);
+        }
+
+        /* ─── Live stats ─── */
+        .live-stats {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            font-size: 0.82rem;
+            color: var(--text-muted);
+            padding: 4px 0;
+        }
+        .live-dot {
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: #22c55e;
+            animation: dotBlink 1.5s ease-in-out infinite;
+        }
+        .live-number {
+            font-weight: 800;
+            color: #fff;
+            font-size: 0.9rem;
+        }
+
+        /* ─── Winners section ─── */
+        .winners-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            max-height: 240px;
+            overflow-y: auto;
+            padding-right: 4px;
+        }
+        .winners-list::-webkit-scrollbar {
+            width: 3px;
+        }
+        .winners-list::-webkit-scrollbar-thumb {
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 10px;
+        }
+        .winner-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 12px;
+            background: rgba(255, 255, 255, 0.02);
+            border-radius: var(--radius-sm);
+            font-size: 0.8rem;
+            animation: fadeInUp 0.4s ease-out;
+            border: 1px solid rgba(255, 255, 255, 0.04);
+        }
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(12px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .winner-avatar {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 0.85rem;
+            color: #fff;
+        }
+        .winner-info {
+            flex: 1;
+            min-width: 0;
+        }
+        .winner-name {
+            font-weight: 700;
+            color: #fff;
+            font-size: 0.82rem;
+        }
+        .winner-city {
+            font-size: 0.7rem;
+            color: var(--text-muted);
+        }
+        .winner-time {
+            font-size: 0.68rem;
+            color: #4ade80;
+            font-weight: 600;
+            flex-shrink: 0;
+        }
+
+        /* ─── Toast notifications ─── */
+        .toast-container {
+            position: fixed;
+            bottom: 20px;
+            left: 16px;
+            right: 16px;
+            z-index: 9999;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            pointer-events: none;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+        .toast {
+            background: rgba(20, 20, 40, 0.9);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 50px;
+            padding: 10px 18px;
+            font-size: 0.78rem;
+            font-weight: 600;
+            color: #fff;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            animation: slideInUp 0.5s cubic-bezier(0.16, 1, 0.3, 1), fadeOut 0.5s 3.5s ease-out forwards;
+            pointer-events: auto;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+            max-width: 100%;
+        }
+        @keyframes slideInUp {
+            from {
+                transform: translateY(80px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+        @keyframes fadeOut {
+            to {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+        }
+        .toast-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #22c55e;
+            flex-shrink: 0;
+            animation: dotBlink 1s ease-in-out infinite;
+        }
+
+        /* ─── Confetti canvas ─── */
+        #confetti-canvas {
+            position: fixed;
+            inset: 0;
+            z-index: 9998;
+            pointer-events: none;
+            display: none;
+        }
+        #confetti-canvas.active {
+            display: block;
+        }
+
+        /* ─── Section titles ─── */
+        .section-title {
+            font-size: 0.9rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--text-muted);
+            margin-bottom: 2px;
+            text-align: center;
+        }
+        .section-title-small {
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--text-dim);
+            text-align: center;
+        }
+
+        /* ─── Share row ─── */
+        .share-buttons-row {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        /* ─── Responsive ─── */
+        @media (min-width: 420px) {
+            .hero-title {
+                font-size: 1.9rem;
+            }
+            .phone-mockup {
+                width: 150px;
+                height: 300px;
+                border-radius: 26px;
+            }
+            .phone-screen {
+                border-radius: 19px;
+            }
+            .btn-primary {
+                font-size: 1.1rem;
+                padding: 18px 40px;
+            }
+            .countdown-digits {
+                font-size: 2rem;
+            }
+        }
+        @media (min-width: 768px) {
+            .main-container {
+                padding: 24px 20px 50px;
+                gap: 22px;
+            }
+            .hero-title {
+                font-size: 2.2rem;
+            }
+            .glass-card {
+                padding: 24px 22px;
+            }
+            .share-buttons-row {
+                gap: 10px;
+            }
+            .btn-share {
+                font-size: 0.85rem;
+                padding: 12px 20px;
+            }
+        }
+
+        /* ─── Utility ─── */
+        .text-center {
+            text-align: center;
+        }
+        .mt-2 {
+            margin-top: 8px;
+        }
+        .mt-3 {
+            margin-top: 12px;
+        }
+        .mb-2 {
+            margin-bottom: 8px;
+        }
+        .hidden {
+            display: none !important;
+        }
+        .fade-in {
+            animation: fadeIn 0.5s ease-out;
+        }
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ─── Floating particles background ─── -->
+    <div class="particles-container" id="particlesContainer" aria-hidden="true"></div>
+
+    <!-- ─── Confetti canvas ─── -->
+    <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+    <!-- ─── Toast notifications container ─── -->
+    <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+    <!-- ─── Main content ─── -->
+    <main class="main-container" id="mainContainer">
+
+        <!-- ─── HERO CARD ─── -->
+        <section class="glass-card hero-section fade-in">
+            <span class="hero-badge">🔥 Exclusive Giveaway</span>
+            <h1 class="hero-title">Win a Brand New Smartphone</h1>
+            <p class="hero-subtitle">Premium flagship device • Free entry • Limited time</p>
+
+            <!-- Phone mockup -->
+            <div class="phone-mockup-wrapper">
+                <div class="phone-glow"></div>
+                <div class="phone-mockup">
+                    <div class="phone-notch"></div>
+                    <div class="phone-screen">
+                        <div class="phone-screen-shine"></div>
+                        <div class="phone-screen-inner">
+                            <span class="phone-screen-icon">📱</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Countdown -->
+            <div class="countdown-card" id="countdownCard">
+                <span class="countdown-label">⏳ Ends in</span>
+                <span class="countdown-digits" id="countdownDisplay">10:00</span>
+            </div>
+
+            <!-- Slots -->
+            <div class="slots-row">
+                <span class="slots-dot"></span>
+                <span>Limited Slots Left:</span>
+                <span class="slots-number" id="slotsNumber">47</span>
+            </div>
+
+            <!-- Entry button (initial state) -->
+            <div class="text-center mt-2" id="entryButtonWrapper">
+                <button class="btn btn-primary" id="btnEnterGiveaway" onclick="handleEnterClick()">
+                    🎁 Enter Giveaway
+                </button>
+            </div>
+
+            <!-- Share section (hidden initially) -->
+            <div id="shareSection" class="hidden fade-in mt-3">
+                <div class="progress-section">
+                    <div class="progress-header">
+                        <span>🔗 Shares to unlock:</span>
+                        <span class="progress-count" id="shareProgressText">0 / 5</span>
+                    </div>
+                    <div class="progress-bar-outer">
+                        <div class="progress-bar-inner" id="progressBar" style="width: 0%;"></div>
+                    </div>
+                </div>
+                <p style="font-size:0.78rem;color:var(--text-muted);text-align:center;margin:8px 0;">
+                    Share with friends to complete your entry!
+                </p>
+                <div class="share-buttons-row">
+                    <button class="btn btn-share whatsapp" onclick="handleShare('whatsapp')" aria-label="Share on WhatsApp">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.165-.173.199-.347.223-.644.074-.297-.149-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.67-1.612-.918-2.207-.242-.58-.487-.5-.67-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.48 0 1.464 1.065 2.878 1.213 3.076.149.198 2.095 3.2 5.076 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+                        WhatsApp
+                    </button>
+                    <button class="btn btn-share telegram" onclick="handleShare('telegram')" aria-label="Share on Telegram">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.161c-.18 1.897-.96 6.502-1.359 8.627-.168.9-.5 1.201-.82 1.23-.697.064-1.226-.46-1.901-.903-1.056-.692-1.653-1.123-2.678-1.799-1.185-.781-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.015-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.009-1.252-.242-1.865-.441-.752-.245-1.349-.374-1.297-.79.027-.216.325-.437.893-.662 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635.099-.002.321.023.465.14.12.098.153.228.17.32.016.093.036.306.02.472z"/></svg>
+                        Telegram
+                    </button>
+                    <button class="btn btn-share copy" onclick="handleShare('copy')" aria-label="Copy link">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                        Copy Link
+                    </button>
+                </div>
+            </div>
+
+            <!-- Success state (hidden initially) -->
+            <div id="successSection" class="hidden fade-in text-center mt-3">
+                <div class="success-badge">✅ You Are Successfully Entered!</div>
+                <p style="font-size:0.85rem;color:var(--text-muted);margin-top:8px;">
+                    Your confirmation ID:
+                </p>
+                <div class="confirmation-id" id="confirmationId">GW-XXXX-XXXX</div>
+                <p style="font-size:0.7rem;color:var(--text-dim);margin-top:6px;">
+                    Winner will be announced after the countdown ends. Good luck! 🍀
+                </p>
+            </div>
+        </section>
+
+        <!-- ─── LIVE STATS CARD ─── -->
+        <section class="glass-card text-center fade-in">
+            <div class="live-stats">
+                <span class="live-dot"></span>
+                <span>👥 Total Participants:</span>
+                <span class="live-number" id="liveParticipants">3,245</span>
+            </div>
+        </section>
+
+        <!-- ─── RECENT WINNERS CARD ─── -->
+        <section class="glass-card fade-in">
+            <p class="section-title">🏆 Recent Winners</p>
+            <ul class="winners-list" id="winnersList">
+                <!-- Dynamically populated -->
+            </ul>
+        </section>
+
+    </main>
+
+    <script>
+        (function() {
+            // ────────────────────────────────────
+            // 🔐 LOCAL STORAGE KEYS
+            // ────────────────────────────────────
+            const STORAGE_KEY_SHARES = 'gv_share_count';
+            const STORAGE_KEY_UNLOCKED = 'gv_entry_unlocked';
+            const STORAGE_KEY_CONF_ID = 'gv_confirmation_id';
+
+            // ────────────────────────────────────
+            // 📊 STATE
+            // ────────────────────────────────────
+            let shareCount = parseInt(localStorage.getItem(STORAGE_KEY_SHARES)) || 0;
+            let isUnlocked = localStorage.getItem(STORAGE_KEY_UNLOCKED) === 'true';
+            let confirmationId = localStorage.getItem(STORAGE_KEY_CONF_ID) || '';
+            let hasStartedEntry = shareCount > 0 || isUnlocked; // If they've clicked enter before
+            let slotsLeft = 47;
+            let liveParticipants = 3245;
+            let countdownSeconds = 600; // 10 minutes
+            let countdownInterval = null;
+            let statsInterval = null;
+            let slotsInterval = null;
+            let toastInterval = null;
+            let winnerUpdateInterval = null;
+
+            // ────────────────────────────────────
+            // 🎨 DOM REFERENCES
+            // ────────────────────────────────────
+            const btnEnterGiveaway = document.getElementById('btnEnterGiveaway');
+            const entryButtonWrapper = document.getElementById('entryButtonWrapper');
+            const shareSection = document.getElementById('shareSection');
+            const successSection = document.getElementById('successSection');
+            const shareProgressText = document.getElementById('shareProgressText');
+            const progressBar = document.getElementById('progressBar');
+            const confirmationIdEl = document.getElementById('confirmationId');
+            const countdownDisplay = document.getElementById('countdownDisplay');
+            const countdownCard = document.getElementById('countdownCard');
+            const slotsNumberEl = document.getElementById('slotsNumber');
+            const liveParticipantsEl = document.getElementById('liveParticipants');
+            const winnersListEl = document.getElementById('winnersList');
+            const toastContainer = document.getElementById('toastContainer');
+            const confettiCanvas = document.getElementById('confetti-canvas');
+            const particlesContainer = document.getElementById('particlesContainer');
+
+            // ────────────────────────────────────
+            // 🎭 INDIAN NAMES & CITIES POOL
+            // ────────────────────────────────────
+            const indianNames = [
+                'Rahul Sharma', 'Priya Patel', 'Amit Kumar', 'Sneha Reddy', 'Vikram Singh',
+                'Neha Gupta', 'Arjun Nair', 'Deepika Menon', 'Rajesh Verma', 'Ananya Iyer',
+                'Karthik Rao', 'Pooja Joshi', 'Sanjay Yadav', 'Meera Krishnan', 'Rohit Agarwal',
+                'Divya Chauhan', 'Nikhil Kapoor', 'Shweta Das', 'Manoj Tiwari', 'Ritu Saxena'
+            ];
+            const indianCities = [
+                'Delhi', 'Mumbai', 'Bangalore', 'Hyderabad', 'Chennai',
+                'Pune', 'Kolkata', 'Ahmedabad', 'Jaipur', 'Lucknow',
+                'Surat', 'Indore', 'Nagpur', 'Bhopal', 'Chandigarh'
+            ];
+
+            // ────────────────────────────────────
+            // 🌈 AVATAR COLORS
+            // ────────────────────────────────────
+            const avatarColors = [
+                '#e8548c', '#7c3aed', '#f0a832', '#22c55e', '#3b82f6',
+                '#ef4444', '#8b5cf6', '#ec4899', '#14b8a6', '#f97316',
+                '#6366f1', '#06b6d4', '#a855f7', '#10b981', '#f59e0b'
+            ];
+
+            // ────────────────────────────────────
+            // 🎯 INITIALIZATION
+            // ────────────────────────────────────
+            function init() {
+                // Generate confirmation ID if unlocked but missing
+                if (isUnlocked && !confirmationId) {
+                    confirmationId = generateConfirmationId();
+                    localStorage.setItem(STORAGE_KEY_CONF_ID, confirmationId);
+                }
+
+                // Apply saved state
+                if (isUnlocked) {
+                    showUnlockedState();
+                } else if (hasStartedEntry && shareCount > 0) {
+                    showShareState();
+                    updateShareProgress();
+                }
+
+                // Update confirmation ID display
+                if (confirmationId) {
+                    confirmationIdEl.textContent = confirmationId;
+                }
+
+                // Start all intervals
+                startCountdown();
+                startLiveStats();
+                startSlotsDecrease();
+                startToastNotifications();
+                populateInitialWinners();
+                startWinnerUpdates();
+                createParticles();
+
+                // Update slots display
+                updateSlotsDisplay();
+                updateLiveParticipantsDisplay();
+            }
+
+            // ────────────────────────────────────
+            // 🎫 CONFIRMATION ID GENERATOR
+            // ────────────────────────────────────
+            function generateConfirmationId() {
+                const chars = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+                let part1 = '';
+                let part2 = '';
+                for (let i = 0; i < 4; i++) part1 += chars.charAt(Math.floor(Math.random() * chars.length));
+                for (let i = 0; i < 4; i++) part2 += chars.charAt(Math.floor(Math.random() * chars.length));
+                const digits = Math.floor(1000 + Math.random() * 9000);
+                return `GW-${part1}-${part2}-${digits}`;
+            }
+
+            // ────────────────────────────────────
+            // 🖱️ ENTER BUTTON HANDLER
+            // ────────────────────────────────────
+            window.handleEnterClick = function() {
+                if (isUnlocked) return; // Already unlocked
+
+                // Show loading state
+                const originalHTML = btnEnterGiveaway.innerHTML;
+                btnEnterGiveaway.innerHTML = '<span class="spinner"></span> Processing...';
+                btnEnterGiveaway.disabled = true;
+                btnEnterGiveaway.style.pointerEvents = 'none';
+
+                // Simulate loading (1.5 seconds)
+                setTimeout(() => {
+                    btnEnterGiveaway.innerHTML = originalHTML;
+                    btnEnterGiveaway.disabled = false;
+                    btnEnterGiveaway.style.pointerEvents = 'auto';
+                    hasStartedEntry = true;
+                    showShareState();
+                    // Trigger subtle vibration if supported
+                    triggerVibration([50]);
+                }, 1500);
+            };
+
+            // ────────────────────────────────────
+            // 📤 SHARE HANDLER
+            // ────────────────────────────────────
+            window.handleShare = function(platform) {
+                if (isUnlocked) return; // Already unlocked, but still allow sharing
+
+                const currentUrl = window.location.href;
+                const shareText = encodeURIComponent(
+                    '🎁 Win a Brand New Smartphone! Enter now for free — limited slots available! 👉 ' +
+                    currentUrl);
+
+                switch (platform) {
+                    case 'whatsapp':
+                        window.open('https://wa.me/?text=' + shareText, '_blank', 'noopener,noreferrer');
+                        break;
+                    case 'telegram':
+                        window.open(
+                            'https://t.me/share/url?url=' + encodeURIComponent(currentUrl) +
+                            '&text=' + shareText,
+                            '_blank', 'noopener,noreferrer');
+                        break;
+                    case 'copy':
+                        if (navigator.clipboard && navigator.clipboard.writeText) {
+                            navigator.clipboard.writeText(currentUrl).then(() => {
+                                showCopyFeedback();
+                            }).catch(() => {
+                                fallbackCopy(currentUrl);
+                            });
+                        } else {
+                            fallbackCopy(currentUrl);
+                        }
+                        break;
+                }
+
+                // Increment share count
+                incrementShareCount();
+
+                // Trigger vibration
+                triggerVibration([30]);
+            };
+
+            function fallbackCopy(text) {
+                const textarea = document.createElement('textarea');
+                textarea.value = text;
+                textarea.style.position = 'fixed';
+                textarea.style.opacity = '0';
+                document.body.appendChild(textarea);
+                textarea.select();
+                try {
+                    document.execCommand('copy');
+                    showCopyFeedback();
+                } catch (e) {
+                    // Silent fail
+                }
+                document.body.removeChild(textarea);
+            }
+
+            function showCopyFeedback() {
+                const copyBtn = document.querySelector('.btn-share.copy');
+                if (copyBtn) {
+                    const origText = copyBtn.textContent.trim();
+                    copyBtn.textContent = '✓ Copied!';
+                    copyBtn.style.color = '#4ade80';
+                    copyBtn.style.borderColor = 'rgba(34,197,94,0.5)';
+                    setTimeout(() => {
+                        copyBtn.textContent = 'Copy Link';
+                        copyBtn.style.color = '#ccc';
+                        copyBtn.style.borderColor = 'rgba(255,255,255,0.2)';
+                    }, 2000);
+                }
+                // Also show a quick toast
+                showQuickToast('🔗 Link copied to clipboard!');
+            }
+
+            function incrementShareCount() {
+                if (isUnlocked) return;
+                shareCount++;
+                if (shareCount > 5) shareCount = 5; // Cap at 5 for progress
+                localStorage.setItem(STORAGE_KEY_SHARES, shareCount);
+                updateShareProgress();
+
+                // Check if reached 5 shares
+                if (shareCount >= 5 && !isUnlocked) {
+                    unlockEntry();
+                }
+            }
+
+            function updateShareProgress() {
+                const displayCount = Math.min(shareCount, 5);
+                shareProgressText.textContent = displayCount + ' / 5';
+                const percentage = (displayCount / 5) * 100;
+                progressBar.style.width = percentage + '%';
+
+                // Change color when complete
+                if (displayCount >= 5) {
+                    progressBar.style.background = 'linear-gradient(90deg, #22c55e, #4ade80)';
+                    progressBar.style.boxShadow = '0 0 14px rgba(34,197,94,0.6)';
+                }
+            }
+
+            // ────────────────────────────────────
+            // 🔓 UNLOCK ENTRY
+            // ────────────────────────────────────
+            function unlockEntry() {
+                isUnlocked = true;
+                confirmationId = generateConfirmationId();
+                localStorage.setItem(STORAGE_KEY_UNLOCKED, 'true');
+                localStorage.setItem(STORAGE_KEY_CONF_ID, confirmationId);
+                confirmationIdEl.textContent = confirmationId;
+                showUnlockedState();
+                triggerCelebration();
+                triggerVibration([100, 60, 100, 60, 200]);
+            }
+
+            function showUnlockedState() {
+                entryButtonWrapper.classList.add('hidden');
+                shareSection.classList.add('hidden');
+                successSection.classList.remove('hidden');
+                // Update progress to full
+                shareProgressText.textContent = '5 / 5';
+                progressBar.style.width = '100%';
+                progressBar.style.background = 'linear-gradient(90deg, #22c55e, #4ade80)';
+                progressBar.style.boxShadow = '0 0 14px rgba(34,197,94,0.6)';
+                // Show the share section with completed progress
+                shareSection.classList.remove('hidden');
+                // Disable share buttons visually
+                const shareBtns = shareSection.querySelectorAll('.btn-share');
+                shareBtns.forEach(btn => {
+                    btn.style.opacity = '0.6';
+                    btn.style.pointerEvents = 'none';
+                });
+            }
+
+            function showShareState() {
+                entryButtonWrapper.classList.add('hidden');
+                shareSection.classList.remove('hidden');
+                successSection.classList.add('hidden');
+                updateShareProgress();
+            }
+
+            // ────────────────────────────────────
+            // 🎉 CELEBRATION
+            // ────────────────────────────────────
+            function triggerCelebration() {
+                launchConfetti();
+                // Also show a big toast
+                showQuickToast('🎉 Entry Confirmed! You are now in the draw!');
+            }
+
+            function triggerVibration(pattern) {
+                if (navigator.vibrate && navigator.vibrate.toString().indexOf('function') > -1) {
+                    try {
+                        navigator.vibrate(pattern);
+                    } catch (e) {
+                        // Vibration not supported or blocked
+                    }
+                }
+            }
+
+            // ────────────────────────────────────
+            // 🎊 CONFETTI ANIMATION
+            // ────────────────────────────────────
+            function launchConfetti() {
+                confettiCanvas.classList.add('active');
+                const canvas = confettiCanvas;
+                const ctx = canvas.getContext('2d');
+                canvas.width = window.innerWidth;
+                canvas.height = window.innerHeight;
+
+                const particles = [];
+                const colors = [
+                    '#f0a832', '#fcc849', '#e8548c', '#7c3aed', '#22c55e',
+                    '#3b82f6', '#ef4444', '#ff6b6b', '#ffd93d', '#6bcb77',
+                    '#4d96ff', '#ff922b', '#20c997', '#ff6eb4', '#a78bfa'
+                ];
+
+                const particleCount = 180;
+
+                for (let i = 0; i < particleCount; i++) {
+                    particles.push({
+                        x: Math.random() * canvas.width,
+                        y: Math.random() * -canvas.height,
+                        size: Math.random() * 8 + 3,
+                        color: colors[Math.floor(Math.random() * colors.length)],
+                        speedY: Math.random() * 4 + 3,
+                        speedX: (Math.random() - 0.5) * 3,
+                        rotation: Math.random() * 360,
+                        rotationSpeed: (Math.random() - 0.5) * 8,
+                        shape: Math.random() > 0.5 ? 'rect' : 'circle',
+                        opacity: 1,
+                        decay: Math.random() * 0.02 + 0.005,
+                    });
+                }
+
+                let frameCount = 0;
+                const maxFrames = 200;
+
+                function animate() {
+                    frameCount++;
+                    ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+                    let allDone = true;
+                    particles.forEach(p => {
+                        if (p.opacity <= 0) return;
+                        allDone = false;
+                        p.y += p.speedY;
+                        p.x += p.speedX;
+                        p.speedY += 0.04; // gravity
+                        p.rotation += p.rotationSpeed;
+                        if (frameCount > 60) p.opacity -= p.decay;
+                        if (p.opacity < 0) p.opacity = 0;
+
+                        ctx.save();
+                        ctx.globalAlpha = p.opacity;
+                        ctx.translate(p.x, p.y);
+                        ctx.rotate((p.rotation * Math.PI) / 180);
+                        ctx.fillStyle = p.color;
+
+                        if (p.shape === 'rect') {
+                            ctx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size * 0.6);
+                        } else {
+                            ctx.beginPath();
+                            ctx.arc(0, 0, p.size / 2, 0, Math.PI * 2);
+                            ctx.fill();
+                        }
+                        ctx.restore();
+                    });
+
+                    if (allDone || frameCount >= maxFrames) {
+                        ctx.clearRect(0, 0, canvas.width, canvas.height);
+                        confettiCanvas.classList.remove('active');
+                        return;
+                    }
+                    requestAnimationFrame(animate);
+                }
+                requestAnimationFrame(animate);
+            }
+
+            // ────────────────────────────────────
+            // ⏳ COUNTDOWN TIMER
+            // ────────────────────────────────────
+            function startCountdown() {
+                updateCountdownDisplay();
+                countdownInterval = setInterval(() => {
+                    countdownSeconds--;
+                    if (countdownSeconds <= 0) {
+                        countdownSeconds = 0;
+                        clearInterval(countdownInterval);
+                        countdownDisplay.textContent = '00:00';
+                        countdownCard.classList.add('countdown-urgent');
+                    }
+                    updateCountdownDisplay();
+                    // Add urgent class when under 60 seconds
+                    if (countdownSeconds < 60 && countdownSeconds > 0) {
+                        countdownDisplay.classList.add('countdown-urgent');
+                    }
+                }, 1000);
+            }
+
+            function updateCountdownDisplay() {
+                const mins = Math.floor(countdownSeconds / 60);
+                const secs = countdownSeconds % 60;
+                countdownDisplay.textContent =
+                    String(mins).padStart(2, '0') + ':' + String(secs).padStart(2, '0');
+            }
+
+            // ────────────────────────────────────
+            // 📊 LIVE STATS
+            // ────────────────────────────────────
+            function startLiveStats() {
+                statsInterval = setInterval(() => {
+                    const increment = Math.floor(Math.random() * 3) + 1;
+                    liveParticipants += increment;
+                    updateLiveParticipantsDisplay();
+                }, 3000 + Math.random() * 3000);
+            }
+
+            function updateLiveParticipantsDisplay() {
+                liveParticipantsEl.textContent = liveParticipants.toLocaleString('en-IN');
+            }
+
+            // ────────────────────────────────────
+            // 🎫 SLOTS DECREASE
+            // ────────────────────────────────────
+            function startSlotsDecrease() {
+                slotsInterval = setInterval(() => {
+                    if (slotsLeft > 3) {
+                        slotsLeft -= Math.floor(Math.random() * 2) + 1;
+                        updateSlotsDisplay();
+                    }
+                }, 25000 + Math.random() * 20000);
+            }
+
+            function updateSlotsDisplay() {
+                slotsNumberEl.textContent = Math.max(slotsLeft, 1);
+                // Trigger animation
+                slotsNumberEl.style.animation = 'none';
+                slotsNumberEl.offsetHeight; // reflow
+                slotsNumberEl.style.animation = 'slotDecrease 0.4s ease-out';
+                // Color based on urgency
+                if (slotsLeft <= 10) {
+                    slotsNumberEl.style.color = '#ef4444';
+                } else if (slotsLeft <= 25) {
+                    slotsNumberEl.style.color = '#f97316';
+                }
+            }
+
+            function decreaseSlotsOnEntry() {
+                if (slotsLeft > 2) {
+                    slotsLeft--;
+                    updateSlotsDisplay();
+                }
+            }
+
+            // ────────────────────────────────────
+            // 🔔 TOAST NOTIFICATIONS
+            // ────────────────────────────────────
+            function startToastNotifications() {
+                // Show first toast after 3 seconds
+                setTimeout(() => {
+                    showRandomToast();
+                    // Then every 8-15 seconds
+                    scheduleNextToast();
+                }, 3000);
+            }
+
+            function scheduleNextToast() {
+                const delay = 8000 + Math.random() * 8000;
+                toastInterval = setTimeout(() => {
+                    showRandomToast();
+                    scheduleNextToast();
+                }, delay);
+            }
+
+            function showRandomToast() {
+                const name = indianNames[Math.floor(Math.random() * indianNames.length)];
+                const city = indianCities[Math.floor(Math.random() * indianCities.length)];
+                const toast = document.createElement('div');
+                toast.className = 'toast';
+                toast.innerHTML = `
+                <span class="toast-dot"></span>
+                <span><strong>${name}</strong> from ${city} just entered!</span>
+              `;
+                toastContainer.appendChild(toast);
+
+                // Decrease slots on entry
+                decreaseSlotsOnEntry();
+                // Also bump live participants
+                liveParticipants += Math.floor(Math.random() * 2) + 1;
+                updateLiveParticipantsDisplay();
+
+                // Remove toast after animation
+                setTimeout(() => {
+                    if (toast.parentNode) {
+                        toast.remove();
+                    }
+                }, 4200);
+            }
+
+            function showQuickToast(message) {
+                const toast = document.createElement('div');
+                toast.className = 'toast';
+                toast.innerHTML = `
+                <span class="toast-dot" style="background:#f0a832;"></span>
+                <span>${message}</span>
+              `;
+                toastContainer.appendChild(toast);
+                setTimeout(() => {
+                    if (toast.parentNode) {
+                        toast.remove();
+                    }
+                }, 3500);
+            }
+
+            // ────────────────────────────────────
+            // 🏆 WINNERS SECTION
+            // ────────────────────────────────────
+            function populateInitialWinners() {
+                const initialWinners = generateRandomWinners(7);
+                renderWinnersList(initialWinners);
+            }
+
+            function generateRandomWinners(count) {
+                const winners = [];
+                for (let i = 0; i < count; i++) {
+                    const name = indianNames[Math.floor(Math.random() * indianNames.length)];
+                    const city = indianCities[Math.floor(Math.random() * indianCities.length)];
+                    const minutesAgo = Math.floor(Math.random() * 45) + 1;
+                    winners.push({
+                        name,
+                        city,
+                        timeAgo: minutesAgo,
+                        color: avatarColors[Math.floor(Math.random() * avatarColors.length)],
+                        initials: name.split(' ').map(n => n[0]).join('').toUpperCase(),
+                    });
+                }
+                // Sort by time (most recent first)
+                winners.sort((a, b) => a.timeAgo - b.timeAgo);
+                return winners;
+            }
+
+            function renderWinnersList(winners) {
+                winnersListEl.innerHTML = winners.map(w => `
+                <li class="winner-item">
+                  <div class="winner-avatar" style="background:${w.color};">${w.initials}</div>
+                  <div class="winner-info">
+                    <div class="winner-name">${w.name}</div>
+                    <div class="winner-city">${w.city}</div>
+                  </div>
+                  <span class="winner-time">${w.timeAgo}m ago</span>
+                </li>
+              `).join('');
+            }
+
+            function startWinnerUpdates() {
+                winnerUpdateInterval = setInterval(() => {
+                    // Get current winners from DOM
+                    const existingItems = winnersListEl.querySelectorAll('.winner-item');
+                    let currentWinners = [];
+                    existingItems.forEach(item => {
+                        const nameEl = item.querySelector('.winner-name');
+                        const cityEl = item.querySelector('.winner-city');
+                        const timeEl = item.querySelector('.winner-time');
+                        if (nameEl && cityEl && timeEl) {
+                            const timeText = timeEl.textContent.replace('m ago', '').trim();
+                            currentWinners.push({
+                                name: nameEl.textContent,
+                                city: cityEl.textContent,
+                                timeAgo: parseInt(timeText) || 1,
+                                color: avatarColors[Math.floor(Math.random() * avatarColors.length)],
+                                initials: nameEl.textContent.split(' ').map(n => n[0]).join('')
+                                    .toUpperCase(),
+                            });
+                        }
+                    });
+
+                    // Increment all times
+                    currentWinners.forEach(w => w.timeAgo += 1);
+
+                    // Occasionally add a new winner at the top
+                    if (Math.random() < 0.4 && currentWinners.length < 12) {
+                        const name = indianNames[Math.floor(Math.random() * indianNames.length)];
+                        const city = indianCities[Math.floor(Math.random() * indianCities.length)];
+                        currentWinners.unshift({
+                            name,
+                            city,
+                            timeAgo: 1,
+                            color: avatarColors[Math.floor(Math.random() * avatarColors.length)],
+                            initials: name.split(' ').map(n => n[0]).join('').toUpperCase(),
+                        });
+                        // Remove oldest if too many
+                        if (currentWinners.length > 10) currentWinners.pop();
+                    }
+
+                    // Sort by time
+                    currentWinners.sort((a, b) => a.timeAgo - b.timeAgo);
+                    renderWinnersList(currentWinners);
+
+                    // Update "m ago" to "Just now" for very recent
+                    const timeEls = winnersListEl.querySelectorAll('.winner-time');
+                    timeEls.forEach(el => {
+                        const val = parseInt(el.textContent.replace('m ago', '').trim());
+                        if (val <= 0) el.textContent = 'Just now';
+                    });
+                }, 30000);
+            }
+
+            // ────────────────────────────────────
+            // ✨ FLOATING PARTICLES
+            // ────────────────────────────────────
+            function createParticles() {
+                const count = 30;
+                for (let i = 0; i < count; i++) {
+                    const particle = document.createElement('div');
+                    particle.className = 'particle';
+                    const size = Math.random() * 3 + 1;
+                    particle.style.width = size + 'px';
+                    particle.style.height = size + 'px';
+                    particle.style.left = Math.random() * 100 + '%';
+                    particle.style.animationDuration = (Math.random() * 12 + 8) + 's';
+                    particle.style.animationDelay = (Math.random() * 10) + 's';
+                    particle.style.background =
+                        `rgba(${200 + Math.random() * 55}, ${180 + Math.random() * 75}, ${220 + Math.random() * 35}, ${0.3 + Math.random() * 0.5})`;
+                    particlesContainer.appendChild(particle);
+                }
+            }
+
+            // ────────────────────────────────────
+            // 📱 WINDOW RESIZE HANDLER
+            // ────────────────────────────────────
+            window.addEventListener('resize', () => {
+                if (confettiCanvas.classList.contains('active')) {
+                    confettiCanvas.width = window.innerWidth;
+                    confettiCanvas.height = window.innerHeight;
+                }
+            });
+
+            // ────────────────────────────────────
+            // 🧹 CLEANUP ON UNLOAD
+            // ────────────────────────────────────
+            window.addEventListener('beforeunload', () => {
+                if (countdownInterval) clearInterval(countdownInterval);
+                if (statsInterval) clearInterval(statsInterval);
+                if (slotsInterval) clearInterval(slotsInterval);
+                if (toastInterval) clearTimeout(toastInterval);
+                if (winnerUpdateInterval) clearInterval(winnerUpdateInterval);
+            });
+
+            // ────────────────────────────────────
+            // 🚀 START THE APP
+            // ────────────────────────────────────
+            init();
+
+            console.log('📱 Smartphone Giveaway Demo Ready');
+            console.log('ℹ️  This is a DEMO only — no real giveaway, no real data collection.');
+            console.log('🔐 Share count:', shareCount, '| Unlocked:', isUnlocked);
+        })();
+    </script>
+</body>
+<script>
+  atOptions = {
+    'key' : '8f2af160d05fb04aba14e502a9e81251',
+    'format' : 'iframe',
+    'height' : 90,
+    'width' : 728,
+    'params' : {}
+  };
+</script>
+<script src="https://www.highperformanceformat.com/8f2af160d05fb04aba14e502a9e81251/invoke.js"></script>
+<script>
+  atOptions = {
+    'key' : '51b68b163e9cc76565f7a184de5b9d42',
+    'format' : 'iframe',
+    'height' : 50,
+    'width' : 320,
+    'params' : {}
+  };
+</script>
+<script src="https://www.highperformanceformat.com/51b68b163e9cc76565f7a184de5b9d42/invoke.js"></script>
+</html>
